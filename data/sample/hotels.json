@@ -1,0 +1,26 @@
+[
+  {
+    "id": "H001",
+    "name": "Dalat Palace Heritage",
+    "price": 1200000,
+    "stars": 5,
+    "rooms": 40,
+    "is_available": true
+  },
+  {
+    "id": "H002",
+    "name": "InterContinental Nha Trang",
+    "price": 1500000,
+    "stars": 5,
+    "rooms": 60,
+    "is_available": true
+  },
+  {
+    "id": "H003",
+    "name": "Ha Long Bay Retreat",
+    "price": 950000,
+    "stars": 4,
+    "rooms": 30,
+    "is_available": false
+  }
+]

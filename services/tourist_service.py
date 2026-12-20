@@ -1,4 +1,4 @@
-"""Tầng Service xử lý nghiệp vụ quản lý hồ sơ khách du lịch (chuyển giao từ B sang A)."""
+"""Tầng Service xử lý nghiệp vụ quản lý hồ sơ khách du lịch ."""
 
 from __future__ import annotations
 

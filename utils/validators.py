@@ -86,3 +86,15 @@ def validate_date_range(
         if end_date <= start_date:
             raise ValidationError("Ngày về phải sau ngày khởi hành.")
     return start_date, end_date
+
+
+def validate_non_negative_int(value: Any, field_name: str) -> int:
+    if isinstance(value, bool):
+        raise ValidationError(f"{field_name} phải là một số nguyên không âm.")
+    try:
+        num = int(value)
+    except (TypeError, ValueError) as exc:
+        raise ValidationError(f"{field_name} phải là một số nguyên hợp lệ.") from exc
+    if num < 0:
+        raise ValidationError(f"{field_name} không được âm.")
+    return num

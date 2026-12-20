@@ -1,0 +1,50 @@
+[
+  {
+    "id": "G001",
+    "name": "Trần Minh Khoa",
+    "phone": "0905111222",
+    "email": "khoa.guide@example.com",
+    "languages": [
+      "Tiếng Việt",
+      "English"
+    ],
+    "experience_years": 6,
+    "schedule": [
+      {
+        "tour_id": "T001",
+        "start_date": "2026-12-05",
+        "end_date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "G002",
+    "name": "Nguyễn Thanh Thảo",
+    "phone": "0906333444",
+    "email": "thao.guide@example.com",
+    "languages": [
+      "Tiếng Việt",
+      "Japanese"
+    ],
+    "experience_years": 4,
+    "schedule": [
+      {
+        "tour_id": "T002",
+        "start_date": "2026-12-29",
+        "end_date": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "G003",
+    "name": "Vũ Hoàng Nam",
+    "phone": "0907555666",
+    "email": "nam.guide@example.com",
+    "languages": [
+      "Tiếng Việt",
+      "Korean"
+    ],
+    "experience_years": 3,
+    "schedule": []
+  }
+]

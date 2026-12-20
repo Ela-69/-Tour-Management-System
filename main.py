@@ -1,9 +1,9 @@
-"""Điểm vào chương trình (Entry Point) cho hệ thống Tour Management System.
+"""Điểm vào chương trình cho hệ thống Tour Management System.
 
 Module này đóng vai trò Composition Root theo kiến trúc phân lớp:
     UI -> Service -> Repository -> Data (JSON)
 
-Nhiệm vụ chính (Thành viên A phụ trách):
+Nhiệm vụ chính 
     1. Đảm bảo thư mục lưu trữ dữ liệu tồn tại.
     2. Khởi tạo các đối tượng Repository (tầng truy xuất dữ liệu JSON).
     3. Khởi tạo các đối tượng Service (tầng xử lý nghiệp vụ) và tiêm phụ thuộc (DI).
@@ -92,6 +92,7 @@ def build_application(data_dir: Path = DATA_DIR) -> MainMenu:
         tour_service=tour_service,
         guide_service=guide_service,
         partner_service=partner_service,
+        booking_service=booking_service,
     )
     booking_menu = BookingMenu(
         booking_service=booking_service,

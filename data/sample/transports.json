@@ -1,0 +1,18 @@
+[
+  {
+    "id": "TR001",
+    "name": "Phương Trang Express",
+    "price": 1800000,
+    "vehicle_type": "Limousine 16 chỗ",
+    "capacity": 16,
+    "is_available": true
+  },
+  {
+    "id": "TR002",
+    "name": "Hải Vân Travel",
+    "price": 2500000,
+    "vehicle_type": "Giường nằm 34 chỗ",
+    "capacity": 34,
+    "is_available": true
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "TS001",
+    "name": "Nguyễn Minh Anh",
+    "phone": "0901234567",
+    "email": "minhanh@example.com",
+    "id_number": "001201001234",
+    "nationality": "Việt Nam"
+  },
+  {
+    "id": "TS002",
+    "name": "Trần Quốc Bảo",
+    "phone": "0912345678",
+    "email": "quocbao@example.com",
+    "id_number": "079200005678",
+    "nationality": "Việt Nam"
+  },
+  {
+    "id": "TS003",
+    "name": "Lê Thu Hương",
+    "phone": "0987654321",
+    "email": "thuhuong@example.com",
+    "id_number": "048202009012",
+    "nationality": "Việt Nam"
+  },
+  {
+    "id": "TS004",
+    "name": "Phạm Đức Huy",
+    "phone": "+84934567890",
+    "email": "duchuy@example.com",
+    "id_number": "036199003456",
+    "nationality": "Việt Nam"
+  }
+]

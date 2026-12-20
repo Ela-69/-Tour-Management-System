@@ -1,6 +1,6 @@
 # Sơ đồ Thiết kế Hướng đối tượng (UML Diagrams)
 
-## 1. UML Class Diagram
+# 1. UML Class Diagram
 
 ```mermaid
 classDiagram
@@ -118,7 +118,7 @@ classDiagram
     Booking --> TourPackage : tour_id
 ```
 
-## 2. Sequence Diagram: Luồng đặt tour (Create Booking)
+# 2. Sequence Diagram: Luồng đặt tour 
 
 ```mermaid
 sequenceDiagram
@@ -144,7 +144,7 @@ sequenceDiagram
     UI-->>Admin: Hiển thị mã booking và tổng tiền
 ```
 
-## 3. Sequence Diagram: Luồng hủy booking & hoàn tiền
+# 3. Sequence Diagram: Luồng hủy booking & hoàn tiền
 
 ```mermaid
 sequenceDiagram
@@ -171,4 +171,40 @@ sequenceDiagram
     BS->>BR: update(B)
     BS-->>UI: (Booking CANCELLED, refund_amount)
     UI-->>Admin: Hiển thị số tiền hoàn trả
+```
+
+# 4. Sequence Diagram: Luồng phân công hướng dẫn viên vào tour
+
+```mermaid
+sequenceDiagram
+    actor Admin
+    participant UI as TourMenu
+    participant TS as TourService
+    participant TPR as TourRepo
+    participant GS as GuideService
+    participant GR as GuideRepo
+    participant G as TourGuide
+    participant T as TourPackage
+
+    Admin->>UI: Nhập mã tour, mã HDV
+    UI->>TS: assign_guide(tour_id, guide_id)
+    TS->>TPR: get(tour_id)
+    TS->>TS: Kiểm tra tour chưa khởi hành
+    TS->>GS: is_available(guide_id, T.start_date, T.end_date)
+    GS->>GR: get(guide_id)
+    GS->>G: is_available(start, end)
+    alt Bị trùng lịch
+        TS-->>UI: Ném GuideConflictError
+    else Hợp lệ
+        TS->>GS: assign(guide_id, T.id, T.start_date, T.end_date)
+        GS->>G: add_assignment(tour_id, start, end)
+        GS->>GR: update(G)
+        opt Đã có HDV cũ
+            TS->>GS: release(old_guide_id, T.id)
+            GS->>GR: update(old_guide)
+        end
+        TS->>T: assign_guide(guide_id)
+        TS->>TPR: update(T)
+        TS-->>UI: TourPackage
+    end
 ```

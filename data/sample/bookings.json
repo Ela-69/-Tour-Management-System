@@ -1,0 +1,65 @@
+[
+  {
+    "id": "B001",
+    "tourist_id": "TS001",
+    "tour_id": "T001",
+    "num_people": 2,
+    "total_price": 11600000,
+    "status": "CONFIRMED",
+    "payments": [
+      {
+        "amount": 5000000,
+        "method": "TRANSFER",
+        "paid_at": "2026-11-20T09:30:00"
+      },
+      {
+        "amount": 6600000,
+        "method": "CARD",
+        "paid_at": "2026-11-28T14:15:00"
+      }
+    ],
+    "refunded": 0
+  },
+  {
+    "id": "B002",
+    "tourist_id": "TS002",
+    "tour_id": "T001",
+    "num_people": 2,
+    "total_price": 11600000,
+    "status": "CANCELLED",
+    "payments": [
+      {
+        "amount": 11600000,
+        "method": "CASH",
+        "paid_at": "2026-11-25T10:00:00"
+      }
+    ],
+    "refunded": 5800000
+  },
+  {
+    "id": "B003",
+    "tourist_id": "TS003",
+    "tour_id": "T002",
+    "num_people": 3,
+    "total_price": 21000000,
+    "status": "PENDING",
+    "payments": [
+      {
+        "amount": 5000000,
+        "method": "TRANSFER",
+        "paid_at": "2026-12-10T16:45:00"
+      }
+    ],
+    "refunded": 0
+  },
+  {
+    "id": "B004",
+    "tourist_id": "TS004",
+    "tour_id": "T003",
+    "num_people": 2,
+    "total_price": 12000000,
+    "status": "PENDING",
+    "payments": [],
+    "refunded": 0
+  }
+]

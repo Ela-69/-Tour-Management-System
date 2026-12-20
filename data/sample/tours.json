@@ -1,0 +1,151 @@
+[
+  {
+    "id": "T001",
+    "name": "Khám phá Đà Lạt mộng mơ",
+    "destination": "Đà Lạt",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-08",
+    "base_price": 2200000,
+    "max_capacity": 12,
+    "itinerary": {
+      "days": [
+        {
+          "day_number": 1,
+          "title": "Đón khách & Hồ Xuân Hương",
+          "activities": [
+            "Check-in khách sạn",
+            "Dạo chợ đêm Đà Lạt"
+          ]
+        },
+        {
+          "day_number": 2,
+          "title": "Đồi chè Cầu Đất & Langbiang",
+          "activities": [
+            "Săn mây sáng",
+            "Tham quan Langbiang"
+          ]
+        },
+        {
+          "day_number": 3,
+          "title": "Thung lũng Tình Yêu",
+          "activities": [
+            "Cà phê view thung lũng",
+            "Mua đặc sản"
+          ]
+        },
+        {
+          "day_number": 4,
+          "title": "Tiễn đoàn",
+          "activities": [
+            "Ăn sáng",
+            "Trả phòng & về Hà Nội/TP.HCM"
+          ]
+        }
+      ]
+    },
+    "guide_id": "G001",
+    "partner_ids": [
+      "H001",
+      "TR001"
+    ]
+  },
+  {
+    "id": "T002",
+    "name": "Nghỉ dưỡng biển Nha Trang",
+    "destination": "Nha Trang",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-01",
+    "base_price": 2800000,
+    "max_capacity": 10,
+    "itinerary": {
+      "days": [
+        {
+          "day_number": 1,
+          "title": "Tới Nha Trang",
+          "activities": [
+            "Nhận phòng",
+            "Tắm biển Trần Phú"
+          ]
+        },
+        {
+          "day_number": 2,
+          "title": "Tour 3 đảo",
+          "activities": [
+            "Lặn ngắm san hô",
+            "Hòn Mun"
+          ]
+        },
+        {
+          "day_number": 3,
+          "title": "VinWonders & Tháp Bà",
+          "activities": [
+            "Tham quan Tháp Bà Ponagar",
+            "Tắm bùn"
+          ]
+        },
+        {
+          "day_number": 4,
+          "title": "Mua sắm & Trả phòng",
+          "activities": [
+            "Chợ Đầm",
+            "Ra sân bay"
+          ]
+        }
+      ]
+    },
+    "guide_id": "G002",
+    "partner_ids": [
+      "H002",
+      "TR001"
+    ]
+  },
+  {
+    "id": "T003",
+    "name": "Xuân về Phú Quốc",
+    "destination": "Phú Quốc",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-18",
+    "base_price": 3500000,
+    "max_capacity": 8,
+    "itinerary": {
+      "days": [
+        {
+          "day_number": 1,
+          "title": "Bắc đảo Phú Quốc",
+          "activities": [
+            "Grand World",
+            "Dinh Cậu"
+          ]
+        },
+        {
+          "day_number": 2,
+          "title": "Cáp treo Hòn Thơm",
+          "activities": [
+            "Vui chơi công viên nước",
+            "Sunset Town"
+          ]
+        },
+        {
+          "day_number": 3,
+          "title": "Nam đảo & Bãi Sao",
+          "activities": [
+            "Tắm biển Bãi Sao",
+            "Chợ đêm Dương Đông"
+          ]
+        },
+        {
+          "day_number": 4,
+          "title": "Tạm biệt đảo ngọc",
+          "activities": [
+            "Mua nước mắm/ngọc trai",
+            "Ra sân bay"
+          ]
+        }
+      ]
+    },
+    "guide_id": null,
+    "partner_ids": [
+      "TR002"
+    ]
+  }
+]
