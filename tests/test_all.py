@@ -1,6 +1,5 @@
 """
 Bộ kiểm thử tự động pytest cho toàn bộ hệ thống Tour Management System.
-Tổng cộng: 34 hàm/phương thức test (36 test case do test_tc06 dùng parametrize).
 """
 
 import csv
